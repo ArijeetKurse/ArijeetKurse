@@ -1,117 +1,114 @@
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0d1117,50:12372a,100:2ea043&text=Arijeet%20Kurse&fontColor=ffffff&fontSize=58&fontAlignY=42&desc=Software%20Engineer%20%7C%20AI%20Enthusiast%20%7C%20Open%20Source&descAlignY=62&descSize=15&animation=fadeIn" width="100%" alt="Arijeet Kurse profile banner" />
-</p>
+# Hey, I'm Arijeet Kurse 👋
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" width="58" alt="Arch Linux logo" />
-</p>
+### Software Engineering Student | Python Developer | Linux & AI Enthusiast
 
-<p align="center">
-  <a href="https://github.com/ArijeetKurse">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1300&color=2EA043&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Exploring+AI+%26+systems+programming.;Learning.+Building.+Contributing." alt="Typing introduction" />
-  </a>
-</p>
+I enjoy building practical software, exploring how systems work, and turning ideas into working projects.
 
-<p align="center">
-  <a href="https://github.com/ArijeetKurse?tab=followers">
-    <img src="https://img.shields.io/github/followers/ArijeetKurse?style=flat&logo=github&label=Followers&color=238636" alt="GitHub followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=ArijeetKurse&style=flat&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
-  <a href="https://github.com/ArijeetKurse?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-238636?style=flat&logo=github" alt="Repositories" />
-  </a>
-</p>
+My interests include **Python development, Linux, cybersecurity, artificial intelligence, and systems programming**.
+
+- 🐧 Exploring Linux and system-level development
+- 🔐 Interested in cybersecurity and privacy-focused software
+- 🤖 Exploring AI-powered and local-first applications
+- 🦀 Currently learning and exploring Rust
+- 💻 Always experimenting with new ideas and technologies
 
 ---
 
-<h3 align="center">01 — About Me</h3>
+## 🚀 Featured Projects
 
-<p align="center">
-  Hey, I'm <strong>Arijeet</strong> 👋
-</p>
+### 🛡️ [ORACLE — Linux Security Monitor](https://github.com/ArijeetKurse/Oracle-)
 
-<p align="center">
-  A software engineering student passionate about building useful things with code.
-  <br/>
-  Currently exploring <strong>AI, systems programming, and open source</strong>.
-  <br/>
-  I learn by building, break things to understand them, and keep improving.
-</p>
+A local-first Linux security monitoring and investigation dashboard.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Currently_Building-PRiority_AI-238636?style=flat-square" alt="Currently building PRiority AI" />
-  <img src="https://img.shields.io/badge/Learning-Rust-238636?style=flat-square" alt="Learning Rust" />
-  <img src="https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
-</p>
+- Process monitoring and investigation
+- Explainable local detection heuristics
+- SQLite-based event history
+- Optional AI-assisted case analysis
+- Linux-focused desktop dashboard
 
----
+**Tech:** Python, SQLite, Linux, JavaScript, Groq
 
-<h3 align="center">02 — Tech Stack</h3>
+### 🔐 [SecureFS — Encrypted File Vault](https://github.com/ArijeetKurse/SecureFS)
 
-<p align="center"><strong>Languages</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,c,cpp&theme=dark" alt="Python, Rust, C and C++" />
-</p>
+A secure file vault with a native Linux desktop interface.
 
-<p align="center"><strong>AI / Machine Learning</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow" />
-</p>
+- AES-256-GCM authenticated encryption
+- Password-based key derivation
+- Tamper detection and integrity verification
+- Forensic audit logging
+- Secure deletion functionality
+- Automated testing
 
-<p align="center"><strong>Databases & Tools</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,redis,git,github,neovim,linux,vscode&theme=dark" alt="MongoDB, Redis, Git, GitHub, Neovim, Linux and VS Code" />
-</p>
+**Tech:** Python, PySide6, Cryptography, Linux
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Powered%20by-Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Powered by Arch Linux" />
-</p>
+### 🍽️ [Restaurant POS & Inventory Management](https://github.com/ArijeetKurse/RMSystem)
+
+A Python-based restaurant point-of-sale and inventory management application.
+
+- Authentication system
+- Menu and inventory management
+- Live order processing
+- Automated billing and GST calculation
+- Sales and trending-item analytics
+
+**Tech:** Python, Tkinter, ttkbootstrap, MySQL
 
 ---
 
-<h3 align="center">03 — GitHub Analytics</h3>
+## 🧰 Technology Stack
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=ArijeetKurse&show_icons=true&theme=transparent&hide_border=true&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=ArijeetKurse&layout=compact&theme=transparent&hide_border=true&title_color=2ea043&text_color=c9d1d9&langs_count=8" alt="Most-used programming languages" />
-</p>
+**Languages**
 
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=ArijeetKurse&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
-</p>
+Python · C · C++ · Rust
+
+**Desktop Development**
+
+Tkinter · PySide6
+
+**Databases**
+
+SQLite · MySQL
+
+**Systems & Platforms**
+
+Linux · Arch Linux · Git · GitHub
+
+**Areas of Interest**
+
+Cybersecurity · Artificial Intelligence · Encryption ·
+Systems Programming · Local-First Software
 
 ---
 
-<h3 align="center">04 — Beyond the Code</h3>
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random developer quote" />
-</p>
+I use GitHub's native contribution calendar to display my contribution history.
+
+You can find it directly on my GitHub profile, below this README.
+
+I intentionally avoid third-party contribution graphs and statistics services so external API or deployment failures cannot affect this profile.
+
+**Explore all my repositories:**
+
+[github.com/ArijeetKurse?tab=repositories](https://github.com/ArijeetKurse?tab=repositories)
 
 ---
 
-<h3 align="center">05 — Let's Connect</h3>
+## 🌐 Let's Connect
+
+- **GitHub:** [@ArijeetKurse](https://github.com/ArijeetKurse)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/arijeet-kurse-59675b328/)
+- **X:** [@AKurse0832](https://x.com/AKurse0832)
+- **Instagram:** [@arijeet_kurse](https://www.instagram.com/arijeet_kurse/)
+- **Email:** [arijeetkurse06@gmail.com](mailto:arijeetkurse06@gmail.com)
+
+---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arijeet-kurse-59675b328/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/AKurse0832">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/arijeet_kurse/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:arijeetkurse06@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <i>Build. Break. Learn. Improve. Repeat.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=2ea043" width="100%" alt="" />
-  <br/>
-  <sub><i>Built with curiosity, caffeine, and a terminal.</i></sub>
-  <br/>
-  <sub>© Arijeet Kurse · Keep building.</sub>
+  Thanks for visiting my profile! ⭐
 </p>
